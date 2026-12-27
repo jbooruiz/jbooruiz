@@ -16,9 +16,7 @@ Casi todo el código es privado, pero las webs se pueden visitar. Viven en una R
 
 ## Con qué trabajo
 
-<img src="img/construir.svg" width="256" alt="Para construir: PHP, Laravel, TypeScript, React, Node.js, Python, FastAPI y WordPress">
-<img src="img/mantener.svg" width="256" alt="Para mantener: Linux, Raspberry Pi, Docker, PM2, GitHub Actions, AWS, MySQL y MongoDB">
-<img src="img/proteger.svg" width="256" alt="Para proteger: Headscale, VPN, ACL, SSH, HTTPS, VLAN, certificados y copias">
+<img src="img/construir.svg" width="270" alt="Para construir: PHP, Laravel, TypeScript, React, Node.js, Python, FastAPI y WordPress"> <img src="img/mantener.svg" width="270" alt="Para mantener: Linux, Raspberry Pi, Docker, PM2, GitHub Actions, AWS, MySQL y MongoDB"> <img src="img/proteger.svg" width="270" alt="Para proteger: Headscale, VPN, ACL, SSH, HTTPS, VLAN, certificados y copias">
 
 <img src="img/ficha.svg" width="100%" alt="Ficha de terminal: desarrollador en Viavox, especialización en ciberseguridad, Santander. TypeScript, PHP y Python. F1, IndyCar y música. Manía: que no falle nada.">
 
